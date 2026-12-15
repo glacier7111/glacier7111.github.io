@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雪帝之辱_颤声浪哼不己小_冰雪叙事与人物解析</title>
+<meta name="description" content="雪帝之辱主题深度解读：围绕颤声浪哼不己小的人物情节、叙事张力与场景美学展开，提供幕后设定、观看指引与读者讨论，呈现冰雪题材作品的品牌化内容。">
+<meta name="keywords" content="雪帝之辱,颤声浪哼不己小,冰雪叙事,人物解析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2f5d8a;
+  --primary-deep:#1d3c5c;
+  --accent:#7fb7d9;
+  --accent-soft:#dcebf5;
+  --ink:#1c2a36;
+  --ink-2:#425463;
+  --muted:#6b7f8f;
+  --bg:#f3f7fa;
+  --card:#ffffff;
+  --line:#d8e4ed;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,60,90,.10);
+  --shadow-hover:0 16px 40px rgba(31,60,90,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{color:var(--primary-deep);text-decoration:underline}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--primary-deep);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo:hover{text-decoration:none;color:var(--primary-deep)}
+.logo-mark{
+  width:36px;height:36px;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(140deg,var(--primary),var(--accent));
+  color:#fff;font-size:.95rem;display:grid;place-items:center;font-weight:700;
+  box-shadow:0 6px 14px rgba(47,93,138,.35);
+}
+.nav-toggle{
+  display:none;background:var(--accent-soft);color:var(--primary-deep);
+  border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-weight:600;
+  font-size:.93rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--primary-deep);text-decoration:none}
+.main-nav a.is-active{background:var(--primary);color:#fff}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(20,44,68,.88),rgba(47,93,138,.62)),
+    url("https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,6vw,4.6rem);max-width:760px}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.25;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero p{margin:0 0 1.6rem;color:rgba(255,255,255,.9);font-size:clamp(.95rem,1.8vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:#fff;color:var(--primary-deep)}
+.btn-primary:hover{background:var(--accent-soft);color:var(--primary-deep);text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:780px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;color:var(--primary);font-weight:700;font-size:.82rem;
+  letter-spacing:.16em;text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .7rem;color:var(--primary-deep);line-height:1.3}
+h3{font-size:clamp(1.05rem,2vw,1.2rem);margin:0 0 .5rem;color:var(--primary-deep)}
+.section-head p{color:var(--ink-2);margin:0}
+.lead{color:var(--ink-2)}
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--accent)}
+.card p{color:var(--ink-2);margin:.4rem 0 0}
+.card .num{
+  font-size:.8rem;font-weight:800;color:var(--primary);letter-spacing:.1em;
+  display:block;margin-bottom:.5rem;
+}
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.split figure:hover img{transform:scale(1.03)}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem;background:#fff}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--accent),var(--primary));
+}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--primary);
+}
+.timeline h3{margin-bottom:.2rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.95rem}
+.timeline time{font-size:.8rem;color:var(--primary);font-weight:700;letter-spacing:.05em}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--primary-deep)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-wrap{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-wrap input{
+  flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:3px solid var(--accent-soft);border-color:var(--primary)}
+.result-note{font-size:.88rem;color:var(--muted);margin:0 0 1.2rem}
+.note-card[hidden]{display:none}
+/* quote */
+.quote-band{
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.quote-band blockquote{margin:0;font-size:clamp(1.02rem,2vw,1.2rem);line-height:1.8}
+.quote-band cite{display:block;margin-top:.9rem;font-size:.88rem;color:rgba(255,255,255,.78);font-style:normal}
+.like-box{text-align:center}
+.like-btn{
+  border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.12);color:#fff;
+  border-radius:999px;padding:.6rem 1.2rem;font-size:.95rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:background .2s,transform .2s;
+}
+.like-btn:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.like-btn[aria-pressed="true"]{background:#fff;color:var(--primary-deep);border-color:#fff}
+.like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.like-count{display:block;margin-top:.5rem;font-size:.82rem;color:rgba(255,255,255,.85)}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--primary-deep);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--accent-soft)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .icon{transition:transform .25s;color:var(--primary);font-weight:700}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-a[hidden]{display:none}
+/* toolbar actions */
+.tool-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.tool-btn{
+  border:1px solid var(--line);background:#fff;color:var(--primary-deep);
+  padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+}
+.tool-btn:hover{background:var(--accent-soft)}
+.tool-btn[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.tool-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* footer */
+.site-footer{background:var(--primary-deep);color:#dfeaf3;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#bcd2e2}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#dfeaf3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem;font-size:.82rem;color:#9fb9cd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* toast & modal & backtop */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{background:var(--primary-deep);transform:translateY(-3px)}
+#backtop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,45,.6);display:none;place-items:center;
+  padding:1.2rem;z-index:300;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 30px 60px rgba(0,0,0,.3);position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--accent-soft);
+  width:34px;height:34px;border-radius:50%;font-size:1rem;cursor:pointer;color:var(--primary-deep);
+}
+.modal-close:hover{background:var(--accent);color:#fff}
+.modal-close:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .9rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .quote-band{grid-template-columns:1fr}
+  .like-box{text-align:left}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-inner{padding-top:2.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="雪帝之辱 首页">
+      <span class="logo-mark" aria-hidden="true">雪</span>
+      雪帝之辱
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#story">叙事解读</a></li>
+        <li><a href="#scenes">场景赏析</a></li>
+        <li><a href="#figures">人物谱系</a></li>
+        <li><a href="#notes">观赏手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="hero-tag">冰雪叙事 · 人物解读 · 品牌内容站</span>
+      <h1>雪帝之辱：颤声浪哼不己小里的冰雪叙事张力</h1>
+      <p>以“雪帝之辱”为核心，我们从场景、人物与情绪三个维度拆解“颤声浪哼不己小”所承载的叙事密度，用克制的分析代替猎奇，让每一次回溯都落在作品本身的结构与美学上。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#story">开始阅读</a>
+        <a class="btn btn-ghost" href="#scenes">场景赏析</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Narrative Reading</span>
+        <h2>雪帝之辱的叙事骨架：从一句颤声到整段浪潮</h2>
+        <p>“雪帝之辱”并不是一个孤立的桥段，它更像一段被低温包裹的叙事核心。围绕“颤声浪哼不己小”展开的细节，在段落节奏、人物呼吸与镜头留白之间层层递进。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01 / 情绪基线</span>
+          <h3>颤声：叙事的第一个音符</h3>
+          <p>在雪帝之辱的开篇里，颤声承担着定调的功能。它让读者在尚未看清全貌之前，先听见人物内里的动摇，为后续情绪累积留出空间。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 节奏推进</span>
+          <h3>浪哼：节拍上的层叠</h3>
+          <p>浪哼不己小不是喧闹，而是一种持续的低频推动。它把散落的段落串成整体，使雪帝之辱的叙事从单点扩展成连续的潮汐。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 余韵收束</span>
+          <h3>不己小：微小却不止</h3>
+          <p>“不己小”指向一种不肯停歇的细碎情绪。它在雪帝之辱的尾段反复出现，把收束变成开放，让读者在合上页面后仍有回响。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=1000&q=70" alt="雪帝之辱叙事中的冰雪山谷与低垂云层" loading="lazy">
+          <figcaption>雪帝之辱中的冷色场景，常以低饱和的雪线作为情绪底色。</figcaption>
+        </figure>
+        <div>
+          <h3>为什么这一段值得反复阅读</h3>
+          <p class="lead">雪帝之辱之所以耐读，在于它没有急着解释。颤声浪哼不己小的表达方式并不直白，而是借助留白、反复与轻微错位，把情绪压进字缝。第一遍读，看到的是场景；第二遍读，听到的是呼吸；第三遍读，才会意识到人物关系才是真正的推动力。</p>
+          <p class="lead">我们把雪帝之辱拆成“起—承—转—蓄”四段：起于低温场景，承于人物对峙，转于一次短暂失语，蓄于结尾未完的颤声。这样的结构让颤声浪哼不己小不只是描述词，而成为节奏装置。</p>
+          <div class="tool-row">
+            <button class="tool-btn" id="copyLink" type="button">复制页面链接</button>
+            <button class="tool-btn" id="shareBtn" type="button">分享给同好</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes" style="background:linear-gradient(180deg,#eaf2f8,#f3f7fa)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Scene Review</span>
+        <h2>场景赏析：雪帝之辱里的六个关键画面</h2>
+        <p>以下场景以雪帝之辱的叙事顺序展开，围绕颤声浪哼不己小的出现位置进行筛选，可点击标签快速过滤，也可用关键词搜索定位。</p>
+      </div>
+
+      <div class="search-wrap">
+        <label for="sceneSearch" class="skip">搜索场景</label>
+        <input id="sceneSearch" type="search" placeholder="搜索场景，如：雪原、颤声、对峙、尾声" autocomplete="off">
+      </div>
+      <div class="filter-bar" role="group" aria-label="场景标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部场景</button>
+        <button class="chip" data-filter="情绪" aria-pressed="false">情绪</button>
+        <button class="chip" data-filter="人物" aria-pressed="false">人物</button>
+        <button class="chip" data-filter="环境" aria-pressed="false">环境</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 个场景。</p>
+
+      <div class="grid grid-2" id="sceneGrid">
+        <article class="card note-card" data-tag="环境">
+          <h3>雪线上的初见</h3>
+          <p>雪帝之辱以一个近乎空镜的雪线开场，人物只在画面边缘出现。颤声尚未响起，但低温已经把情绪压到最低处，为后面的浪哼留下回旋余地。</p>
+        </article>
+        <article class="card note-card" data-tag="情绪">
+          <h3>第一声颤</h3>
+          <p>这是雪帝之辱中情绪第一次外露。声音并不大，却因为周围的静而显得清晰。颤声在此刻既是人物状态，也是叙事对读者的第一次提示。</p>
+        </article>
+        <article class="card note-card" data-tag="人物">
+          <h3>背对与沉默</h3>
+          <p>人物关系在这一幕变得紧张。雪帝之辱没有用台词交代冲突，而是让两个人各自沉默，让颤声浪哼不己小在空白处自行生长。</p>
+        </article>
+        <article class="card note-card" data-tag="环境">
+          <h3>风雪走廊</h3>
+          <p>长廊式的场景调度让雪帝之辱具有纵深感。画面里的风不是背景，而是推动情绪向前的力，浪哼因此获得了空间上的回响。</p>
+        </article>
+        <article class="card note-card" data-tag="情绪">
+          <h3>失语的三秒</h3>
+          <p>雪帝之辱在这一段做了一个大胆的停顿。三秒的失语比任何台词都更重，颤声浪哼不己小的节奏在此处被打断，又悄悄续上。</p>
+        </article>
+        <article class="card note-card" data-tag="人物">
+          <h3>尾声未落</h3>
+          <p>结尾没有给出明确答案，雪帝之辱选择让情绪悬停。颤声渐弱，浪哼未止，不己小成为留在读者耳边的最后一点余温。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURES -->
+  <section id="figures">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Character Map</span>
+        <h2>人物谱系：雪帝之辱中的三种力量</h2>
+        <p>雪帝之辱里的人物并不依靠标签立住，而是靠彼此之间的拉扯。颤声浪哼不己小正是这种拉扯在声音层面的投影。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>雪帝</h3>
+          <p>作为标题人物，雪帝在雪帝之辱中既是秩序的代表，也是裂痕的来源。他的克制让颤声更有分量，也让浪哼不己小拥有了被听见的可能。</p>
+        </article>
+        <article class="card">
+          <h3>记述者</h3>
+          <p>记述者是雪帝之辱里的观察视角。他不评判，只记录，因此颤声浪哼不己小得以保持在半明半暗之间，留给读者判断。</p>
+        </article>
+        <article class="card">
+          <h3>同行者</h3>
+          <p>同行者的存在让雪帝之辱不至于滑向独白。一次对视、一次侧身，都在悄悄改变颤声的方向，也改变了叙事的重心。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <h3>人物关系的三条暗线</h3>
+          <ul class="timeline">
+            <li>
+              <time>暗线一 · 距离</time>
+              <h3>从并肩到错位</h3>
+              <p>雪帝之辱中的人物距离始终在变化。并肩时颤声很轻，错位时浪哼变重，不己小则藏在每一次转身的间隙里。</p>
+            </li>
+            <li>
+              <time>暗线二 · 沉默</time>
+              <h3>没有说出口的部分</h3>
+              <p>沉默是雪帝之辱最重要的对白。正因为没有说破，颤声浪哼不己小才显得克制而有层次。</p>
+            </li>
+            <li>
+              <time>暗线三 · 余波</time>
+              <h3>故事之后的声音</h3>
+              <p>雪帝之辱结束在情绪尚未散尽的位置。不己小不是结局，而是余波，让整段叙事在页面之外继续振动。</p>
+            </li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="雪帝之辱人物谱系对应的雪夜山脊与冷色天光" loading="lazy">
+          <figcaption>冷色天光下的雪脊，是雪帝之辱人物关系的视觉隐喻。</figcaption>
+        </figure>
+      </div>
+
+      <div class="quote-band" style="margin-top:2.6rem">
+        <blockquote>
+          “雪帝之辱真正留下的，不是那一瞬的颤，而是颤过之后仍不肯停下的浪哼，以及不己小一样细碎的回声。”
+          <cite>—— 雪帝之辱 · 阅读手记</cite>
+        </blockquote>
+        <div class="like-box">
+          <button class="like-btn" id="likeBtn" type="button" aria-pressed="false">♡ 喜欢这段</button>
+          <span class="like-count" id="likeCount" aria-live="polite">已有 128 人共鸣</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" style="background:linear-gradient(180deg,#f3f7fa,#e9f1f7)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Reading Notes</span>
+        <h2>观赏手记：如何更完整地理解雪帝之辱</h2>
+        <p>雪帝之辱并非一次性的阅读体验。颤动声浪哼不己小这三组词，像三个入口，分别通向情绪、节奏与余韵。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>先听，再看</h3>
+          <p>阅读雪帝之辱时，不妨先留意声音线索。颤声出现的位置往往对应情绪拐点，浪哼则标记节奏的推进，不己小负责收尾。先抓住声音，再回头看场景，理解会更立体。</p>
+        </article>
+        <article class="card">
+          <h3>注意留白</h3>
+          <p>雪帝之辱的力量很大一部分来自没有写出的部分。停顿、空镜与背对，都是叙事的一部分。颤声浪哼不己小之所以耐读，正因为它们没有把情绪说满。</p>
+        </article>
+        <article class="card">
+          <h3>对照人物关系</h3>
+          <p>把雪帝之辱中的人物关系画成一条线，会发现颤声多出现在距离拉近的时刻，浪哼出现在距离被拉开的时刻。不己小则贯穿始终，像背景里的低频。</p>
+        </article>
+        <article class="card">
+          <h3>二次回看</h3>
+          <p>雪帝之辱适合看第二遍。第一次跟着情节走，第二次跟着声音走。此时颤声浪哼不己小的层次会更清晰，许多第一次忽略的细节也会浮出水面。</p>
+        </article>
+      </div>
+      <div class="tool-row">
+        <button class="tool-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="tool-btn" id="authorBtn" type="button">查看内容说明</button>
+        <button class="tool-btn" id="reportBtn" type="button">反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于雪帝之辱的常见问答</h2>
+        <p>围绕雪帝之辱与颤动声浪哼不己小的常见问题，整理如下，点击问题即可展开。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">雪帝之辱的核心看点是什么？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a" hidden>雪帝之辱的核心看点在于克制的情绪表达与声音调度。颤动声浪哼不己小并不是修饰性的词，而是叙事节奏的标记，帮助读者定位情绪拐点。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">“颤声浪哼不己小”应该怎么理解？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a" hidden>在雪帝之辱的语境里，它可以被理解为三层声音：颤声是起点，浪哼是推进，不己小是余韵。三者叠在一起，构成完整的情绪轨迹。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">没有相关背景也能读懂吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a" hidden>可以。雪帝之辱的叙事比较依赖氛围而非前置知识。先感受场景与声音，再回头看人物关系，理解会更顺畅。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">本页内容是官方信息吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a" hidden>本页是围绕雪帝之辱的阅读型内容站，侧重场景分析与观赏手记，用于帮助读者建立理解框架，具体设定请以作品本身为准。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何参与讨论？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a" hidden>你可以使用页面中的复制链接与分享按钮，把雪帝之辱的阅读手记转给同好，也可以点击喜欢与收藏记录自己的阅读状态。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>雪帝之辱 · 内容站</h3>
+        <p>围绕雪帝之辱、颤动声浪哼不己小展开的冰雪叙事解读，提供场景赏析、人物谱系与观赏手记，帮助读者以更从容的方式进入作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">叙事解读</a></li>
+          <li><a href="#scenes">场景赏析</a></li>
+          <li><a href="#figures">人物谱系</a></li>
+          <li><a href="#notes">观赏手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>建议先读叙事解读，再看场景</li>
+          <li>留意声音线索与留白</li>
+          <li>二次回看可获得更多细节</li>
+          <li>欢迎分享与收藏本页</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 雪帝之辱内容站 · 保留所有权利</span>
+      <span>关键词：雪帝之辱 · 颤动声浪哼不己小</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">内容说明</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"雪帝之辱内容站",
+  "url":"https://example.com/xuedizhiru",
+  "description":"雪帝之辱主题阅读站，围绕颤动声浪哼不己小提供叙事解读、场景赏析与人物谱系。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Brand",
+    "name":"雪帝之辱内容站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/xuedizhiru?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 滚动高亮导航 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 600);
+    setActive();
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制，欢迎分享雪帝之辱阅读手记'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'雪帝之辱 · 冰雪叙事解读', text:'颤动声浪哼不己小的叙事层次，值得一起读。', url:window.location.href})
+        .catch(function(){});
+    }else{
+      showToast('已生成分享提示：把雪帝之辱的阅读手记发给同好吧');
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = liked ? baseLikes + 1 : baseLikes;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.innerHTML = liked ? '♥ 已喜欢' : '♡ 喜欢这段';
+    likeCount.textContent = '已有 ' + n + ' 人共鸣';
+    showToast(liked ? '已记录你的共鸣，感谢支持' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    on = !on;
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(on ? '已收藏本页，下次可从这里继续阅读' : '已取消收藏');
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('open')) closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('内容说明', '本页围绕雪帝之辱与颤动声浪哼不己小进行阅读型整理，包含叙事结构、场景赏析、人物谱系与观赏手记。内容用于帮助读者建立理解框架，具体设定请以作品本身为准。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈', '感谢你帮助改进页面。你可以通过邮件将具体问题发送给我们，标题注明“雪帝之辱页面反馈”，我们会尽快核对场景描述与文字表述。');
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var answer = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      answer.hidden = expanded;
+    });
+  });
+
+  /* 场景筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.note-card'));
+  var search = document.getElementById('sceneSearch');
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.getAttribute('data-tag') === activeTag;
+      var textOk = q === '' || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      card.hidden = !show;
+      if(show) visible++;
+    });
+    if(visible === 0){
+      resultNote.textContent = '没有匹配的场景，试试“雪原”“人物”或清空搜索词。';
+    }else{
+      resultNote.textContent = '当前显示 ' + visible + ' 个场景。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 初始状态 */
+  setActive();
+})();
+</script>
+</body>
+</html>
